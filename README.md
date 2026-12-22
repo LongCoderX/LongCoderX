@@ -10,6 +10,7 @@
 <img src="https://komarev.com/ghpvc/?username=LongCoderX&style=flat-square&color=38b764&label=VISITORS" alt="visitors" />
 <img src="https://img.shields.io/badge/PLAYER%201-READY-1a1c2c?style=flat-square&labelColor=38b764" alt="status" />
 <img src="https://img.shields.io/badge/STACK-TS%20%C2%B7%20NODE%20%C2%B7%20PROMPT-1a1c2c?style=flat-square&labelColor=41a6f6" alt="stack" />
+<img src="https://img.shields.io/badge/VIBE%20CODING-MAX-1a1c2c?style=flat-square&labelColor=ffcd75" alt="vibe coding max" />
 
 </div>
 
@@ -17,11 +18,11 @@
 
 ```console
 ➜  ~ whoami
-LongCoderX  ·  ChengDu  ·  agent 工具链 / prompt 工程 / 消息桥
+LongCoderX  ·  ChengDu  ·  VIBE CODER  ·  agent 工具链 / prompt 工程 / 消息桥
 
 ➜  ~ cat interest.txt
-Pi 扩展       prompt overlay       知识图谱可视化
-飞书全双工    微信 ClawBot 桥接     TypeScript
+VIBE CODING   ████████████████████ MAX
+prompt overlay · Pi 扩展 · 飞书/微信桥 · TypeScript
 
 ➜  ~ echo $MOTTO
 "工具要能装、能卸、能回滚。"
@@ -58,7 +59,7 @@ Pi 扩展       prompt overlay       知识图谱可视化
 
 <div align="center">
 
-<img src="skill-bars.svg" alt="技能条：TypeScript 88 · Prompt Eng. 85 · Bot/Bridge 78 · Node/CLI 72" width="884" />
+<img src="skill-bars.svg" alt="技能条：Vibe Coding MAX · Prompt Craft 96 · Agent Tooling 92 · TypeScript/Node 88 · Ship It 90" width="884" />
 
 <br /><br />
 
@@ -78,7 +79,6 @@ Pi 扩展       prompt overlay       知识图谱可视化
 | 项目 | 说明 | 技术 |
 | :-- | :-- | :-- |
 | **[pi-learn-trail](https://github.com/LongCoderX/pi-learn-trail)** | 按需抽取对话概念、主线/支线网络图查看器、跨项目知识合并 — Pi coding agent 的学习轨迹 | `TypeScript` |
-| **pi-prompt-overlay** | 给 pi 的可插拔 system prompt 覆层：`/overlay` 切换，session > project > global 三级作用域，按模型生效 · 私有仓库 | `TypeScript` |
 | **[feishu-duplex-skill](https://github.com/LongCoderX/feishu-duplex-skill)** | 飞书全双工机器人系统搭建 Skill（脱敏版）：长连接 listener → 白名单过滤 → 消息队列 → agent 唤醒 | `Skill` |
 | **[wechat-clawbot-bridge-skill](https://github.com/LongCoderX/wechat-clawbot-bridge-skill)** | 把 Muse 接进普通微信的最小桥：官方 ClawBot 通道，不装框架、不用公众号 | `Skill` |
 

@@ -1,111 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-label="Skill tree">
-<style>text{font-family:'Courier New',ui-monospace,monospace;font-size:15px}</style>
-<text x="24" y="42" fill="#cfd6ee" font-weight="bold">TypeScript</text>
-<rect x="196" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="212" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="228" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="244" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="260" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="276" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="292" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="308" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="324" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="340" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="356" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="372" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="388" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="404" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="420" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="436" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="452" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="468" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="484" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="500" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="516" y="24" width="13" height="22" fill="#38b764"/>
-<rect x="532" y="24" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="548" y="24" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="564" y="24" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<text x="596" y="42" fill="#38b764" font-weight="bold">&nbsp;88</text>
-<text x="652" y="42" fill="#8b93b0">Pi 扩展 / 图可视化 / 工具链</text>
-<text x="24" y="94" fill="#cfd6ee" font-weight="bold">Prompt Eng.</text>
-<rect x="196" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="212" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="228" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="244" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="260" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="276" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="292" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="308" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="324" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="340" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="356" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="372" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="388" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="404" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="420" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="436" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="452" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="468" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="484" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="500" y="76" width="13" height="22" fill="#41a6f6"/>
-<rect x="516" y="76" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="532" y="76" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="548" y="76" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="564" y="76" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<text x="596" y="94" fill="#41a6f6" font-weight="bold">&nbsp;85</text>
-<text x="652" y="94" fill="#8b93b0">overlay / 模型适配</text>
-<text x="24" y="146" fill="#cfd6ee" font-weight="bold">Bot / Bridge</text>
-<rect x="196" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="212" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="228" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="244" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="260" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="276" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="292" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="308" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="324" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="340" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="356" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="372" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="388" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="404" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="420" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="436" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="452" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="468" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="484" y="128" width="13" height="22" fill="#ffcd75"/>
-<rect x="500" y="128" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="516" y="128" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="532" y="128" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="548" y="128" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="564" y="128" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<text x="596" y="146" fill="#ffcd75" font-weight="bold">&nbsp;78</text>
-<text x="652" y="146" fill="#8b93b0">飞书 / 微信 ClawBot</text>
-<text x="24" y="198" fill="#cfd6ee" font-weight="bold">Node / CLI</text>
-<rect x="196" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="212" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="228" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="244" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="260" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="276" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="292" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="308" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="324" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="340" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="356" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="372" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="388" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="404" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="420" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="436" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="452" y="180" width="13" height="22" fill="#b13e53"/>
-<rect x="468" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="484" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="500" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="516" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="532" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="548" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<rect x="564" y="180" width="13" height="22" fill="#2b3050" opacity="0.55"/>
-<text x="596" y="198" fill="#b13e53" font-weight="bold">&nbsp;72</text>
-<text x="652" y="198" fill="#8b93b0">脚本 / 打包 / 发布</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img" aria-label="Skill tree: Vibe Coding 100, Prompt Craft 96, Agent Tooling 92, TypeScript Node 88, Ship It 90">
+<style>text{font-family:Courier New,ui-monospace,monospace;font-size:15px}</style>
+<text x="26" y="44" fill="#ffcd75" font-weight="bold" letter-spacing="1">VIBE CODING</text>
+<rect x="214" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="230" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="246" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="262" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="278" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="294" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="310" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="326" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="342" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="358" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="374" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="390" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="406" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="422" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="438" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="454" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="470" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="486" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="502" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="518" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="534" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="550" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="566" y="26" width="13" height="22" fill="#ffcd75"/>
+<rect x="582" y="26" width="13" height="22" fill="#ffcd75"/>
+<text x="612" y="44" fill="#ffcd75" font-weight="bold">MAX</text>
+<text x="674" y="44" fill="#8b93b0">需求 -> 设计 -> 代码 -> 上线</text>
+<text x="26" y="94" fill="#cfd6ee" font-weight="bold" letter-spacing="1">PROMPT CRAFT</text>
+<rect x="214" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="230" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="246" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="262" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="278" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="294" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="310" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="326" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="342" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="358" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="374" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="390" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="406" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="422" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="438" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="454" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="470" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="486" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="502" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="518" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="534" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="550" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="566" y="76" width="13" height="22" fill="#38b764"/>
+<rect x="582" y="76" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<text x="612" y="94" fill="#38b764" font-weight="bold">96</text>
+<text x="674" y="94" fill="#8b93b0">overlay / 模型适配 / 上下文</text>
+<text x="26" y="144" fill="#cfd6ee" font-weight="bold" letter-spacing="1">AGENT TOOLING</text>
+<rect x="214" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="230" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="246" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="262" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="278" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="294" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="310" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="326" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="342" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="358" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="374" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="390" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="406" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="422" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="438" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="454" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="470" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="486" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="502" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="518" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="534" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="550" y="126" width="13" height="22" fill="#41a6f6"/>
+<rect x="566" y="126" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<rect x="582" y="126" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<text x="612" y="144" fill="#41a6f6" font-weight="bold">92</text>
+<text x="674" y="144" fill="#8b93b0">Pi 扩展 / Skill 包 / CLI</text>
+<text x="26" y="194" fill="#cfd6ee" font-weight="bold" letter-spacing="1">TYPESCRIPT / NODE</text>
+<rect x="214" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="230" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="246" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="262" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="278" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="294" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="310" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="326" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="342" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="358" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="374" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="390" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="406" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="422" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="438" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="454" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="470" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="486" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="502" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="518" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="534" y="176" width="13" height="22" fill="#b13e53"/>
+<rect x="550" y="176" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<rect x="566" y="176" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<rect x="582" y="176" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<text x="612" y="194" fill="#b13e53" font-weight="bold">88</text>
+<text x="674" y="194" fill="#8b93b0">前端 / 脚本 / 打包</text>
+<text x="26" y="244" fill="#cfd6ee" font-weight="bold" letter-spacing="1">SHIP IT</text>
+<rect x="214" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="230" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="246" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="262" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="278" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="294" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="310" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="326" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="342" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="358" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="374" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="390" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="406" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="422" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="438" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="454" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="470" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="486" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="502" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="518" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="534" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="550" y="226" width="13" height="22" fill="#7b5ea7"/>
+<rect x="566" y="226" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<rect x="582" y="226" width="13" height="22" fill="#2b3050" opacity="0.5"/>
+<text x="612" y="244" fill="#7b5ea7" font-weight="bold">90</text>
+<text x="674" y="244" fill="#8b93b0">迭代 / 复盘 / 回滚</text>
 </svg>
