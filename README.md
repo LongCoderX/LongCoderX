@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="banner.svg" alt="LONGCODERX pixel banner" width="100%" />
+<a href="https://longcoderx.github.io/#play" title="点一下，自己去跑">
+  <img src="banner.svg" alt="LONGCODERX 像素跑酷横幅：橘龙跳跃躲障碍、吃金币" width="100%" />
+</a>
+
+<a href="https://longcoderx.github.io/#play">
+  <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY-PIXEL%20RUNNER-1a1c2c?style=flat-square&labelColor=b13e53" alt="play pixel runner" />
+</a>
 
 <br />
 
